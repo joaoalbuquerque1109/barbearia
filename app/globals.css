@@ -1,0 +1,11 @@
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, Arial, sans-serif; background: #fafafa; color: #111; }
+a { color: inherit; text-decoration: none; }
+main { padding: 24px; }
+.card { background:#fff; border-radius: 12px; padding:16px; border:1px solid #eee; }
+.grid { display:grid; gap:12px; }
+.row { display:flex; gap:8px; align-items:center; }
+button { border:1px solid #ddd; background:#fff; border-radius:8px; padding:8px 12px; cursor:pointer; }
+input, select { border:1px solid #ddd; border-radius:8px; padding:8px 10px; width:100%; }
+ul { margin:0; padding-left:18px; }
